@@ -7,6 +7,7 @@
 <meta name="claude:search" content="A mobile product brochure page for NFOOD's halal stick jelly collection: Black Garlic, Red Ginseng and Queen's Choice (pomegranate). Visitors scroll through the story, promise, line-up, each product with lifestyle and product photography, NFOOD's manufacturing strengths and certifications, and OEM and ODM services, in English, Korean or Turkish. Ivory and deep green with product colour fields of black, red and pink, like a printed brochure.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Sans+Arabic:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&family=Noto+Serif:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -19,7 +20,7 @@ LAYOUT: single column up to 560px, centred on wide screens; sticky EN / KO / TR 
 */
 :root{color-scheme:light;--ivory:#F3EFE6;--green:#2A4437;--gold:#A8925F;--ink:#262626;--soft:#5d5a55;
 --bg:#151413;--rg:#B61D22;--qc:#DB2C54;
---sans:"Noto Sans KR","Noto Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Noto Serif KR","Noto Serif",Georgia,serif}
+--sans:"Noto Sans KR","Noto Sans",system-ui,-apple-system,"Segoe UI","Noto Sans Khmer",sans-serif;--serif:"Noto Serif KR","Noto Serif",Georgia,serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:#1b2622;color:var(--ink);font:15.5px/1.75 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
@@ -32,14 +33,17 @@ p{margin:0 0 1em}
 .sub{font:500 17px/1.5 var(--serif);text-align:center;margin:0 0 26px}
 .rule{width:56px;height:1px;background:var(--gold);margin:0 auto 28px;border:0}
 .ttl{width:auto;max-width:100%;margin:0 auto}
-body:not(.l-en) .en,body:not(.l-ko) .ko,body:not(.l-tr) .tr,body:not(.l-zh) .zh,body:not(.l-ar) .ar{display:none!important}
-.zh,.zh *{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif!important;font-style:normal!important;letter-spacing:0!important}
-.ar,.ar *{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,sans-serif!important;font-style:normal!important;letter-spacing:0!important}
+body:not(.l-en) .en,body:not(.l-ko) .ko,body:not(.l-tr) .tr,body:not(.l-zh) .zh,body:not(.l-ar) .ar,body:not(.l-km) .km{display:none!important}
+.zh,.zh *{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei","Noto Sans Khmer",sans-serif!important;font-style:normal!important;letter-spacing:0!important}
+.ar,.ar *{font-family:"Noto Sans Arabic","Geeza Pro",Tahoma,"Noto Sans Khmer",sans-serif!important;font-style:normal!important;letter-spacing:0!important}
+[lang=km],[lang=km] *{letter-spacing:0!important;font-family:"Noto Sans Khmer","Khmer Sangam MN","Khmer OS",sans-serif!important}
+.km,.km *{font-family:"Noto Sans Khmer","Khmer Sangam MN","Khmer OS",sans-serif!important;font-style:normal!important;letter-spacing:0!important;line-height:1.6!important}
+
 /* bar */
 .bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:6px 14px;background:#2A4437}
 .bar img{width:62px}
 .sw{display:flex;border:1px solid rgba(243,239,230,.35);border-radius:999px;padding:3px}
-.sw button{appearance:none;border:0;background:transparent;color:var(--ivory);font:700 13px var(--sans);min-width:40px;min-height:38px;padding:0 6px;border-radius:999px;cursor:pointer}
+.sw button{appearance:none;border:0;background:transparent;color:var(--ivory);font:700 13px var(--sans);min-width:33px;min-height:36px;padding:0 4px;flex:none;white-space:nowrap;border-radius:999px;cursor:pointer}
 .sw button[aria-pressed=true]{background:var(--ivory);color:var(--green)}
 .sw button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 /* cover */
@@ -132,7 +136,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
 .nfm-open .nfm-btn i{background:transparent}
 .nfm-open .nfm-btn i::before{transform:translateY(6px) rotate(45deg)}
 .nfm-open .nfm-btn i::after{transform:translateY(-6px) rotate(-45deg)}
-.nfm{position:fixed;inset:0;z-index:1000;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:"Noto Sans KR","Noto Sans",-apple-system,system-ui,sans-serif}
+.nfm{position:fixed;inset:0;z-index:1000;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s;font-family:"Noto Sans KR","Noto Sans",-apple-system,system-ui,"Noto Sans Khmer",sans-serif}
 .nfm-open .nfm{opacity:1;visibility:visible}
 .nfm-in{max-width:560px;margin:0 auto;padding:78px 30px 40px}
 .nfm-home{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:16px;font-weight:800;line-height:1;letter-spacing:.1em;color:#1d1d1f;text-decoration:none;margin:0 0 14px;padding-bottom:12px;border-bottom:1px solid rgba(0,0,0,.1);width:100%}.nfm-home:hover{color:#6e6e73}.nfm-home svg{flex:none}
@@ -180,6 +184,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <button type="button" data-l="tr" aria-pressed="false">TR</button>
     <button type="button" data-l="zh" aria-pressed="false" lang="zh">中文</button>
     <button type="button" data-l="ar" aria-pressed="false" lang="ar">عربي</button>
+    <button type="button" data-l="km" aria-pressed="false" lang="km">ខ្មែរ</button>
   </div>
 </nav>
 
@@ -192,12 +197,12 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <p class="lead ko">한국의 건강 가치, 세계가 신뢰하는 품질</p>
     <p class="lead tr">Kore'nin sağlık değerleri, dünyanın güvendiği kalite.</p>
 <p class="lead zh">韩国的健康价值，世界信赖的品质。</p>
-<p class="lead ar" dir="rtl">قيم العافية الكورية، وجودة يثق بها العالم.</p>
+<p class="lead ar" dir="rtl">قيم العافية الكورية، وجودة يثق بها العالم.</p> <p class="lead km" lang="km">គុណតម្លៃសុខភាពកូរ៉េ គុណភាពដែលពិភពលោកទុកចិត្ត។</p>
     <p class="names en">Red Ginseng · Black Garlic · Queen's Choice</p>
     <p class="names ko">홍삼 · 흑마늘 · 퀸즈초이스</p>
     <p class="names tr">Kırmızı Ginseng · Siyah Sarımsak · Queen's Choice</p>
 <p class="names zh">红参 · 黑蒜 · Queen's Choice</p>
-<p class="names ar" dir="rtl">الجينسنغ الأحمر · الثوم الأسود · <bdi>Queen's Choice</bdi></p>
+<p class="names ar" dir="rtl">الجينسنغ الأحمر · الثوم الأسود · <bdi>Queen's Choice</bdi></p> <p class="names km" lang="km">តាំងស៊ីមក្រហម · ខ្ទឹមសខ្មៅ · Queen's Choice</p>
   </div>
 </header>
 
@@ -207,7 +212,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
   <p class="sub ko">한국의 건강 원료에서 시작된 새로운 일상</p>
   <p class="sub tr">Kore'nin Sağlıklı Yaşam Geleneğinden Günlük Hayata.</p>
 <p class="sub zh">从韩国健康传统走进日常生活。</p>
-<p class="sub ar" dir="rtl">من العافية الكورية إلى الحياة اليومية.</p>
+<p class="sub ar" dir="rtl">من العافية الكورية إلى الحياة اليومية.</p> <p class="sub km" lang="km">ពីសុខភាពកូរ៉េ ដល់ជីវិតប្រចាំថ្ងៃ។</p>
   <hr class="rule">
   <div class="en">
     <p class="first">Caring for health knows no borders.</p>
@@ -228,7 +233,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <p>Helal sertifikasına dayanan, farklı kültürlere ve beslenme alışkanlıklarına saygı duyan yaklaşımımızla dünyanın dört bir yanındaki tüketicilere günlük yaşamda kolayca uygulanabilen yeni bir sağlıklı yaşam yolu sunuyoruz.</p>
   </div>
 <div class="zh"><p class="first">关爱健康，没有国界。</p>     <p>NFOOD 着眼于长期以来在健康传统中占有一席之地的原料，并将其重新诠释为现代条状果冻。</p>     <p>我们将红参、黑蒜和石榴与 NFOOD 的条状果冻技术相结合，兼顾美味、营养与便利。</p>     <p>以清真认证为基础，尊重多元文化与饮食习惯，我们为全世界的人们提供一种每天轻松照顾健康的新方式。</p></div>
-<div class="ar" dir="rtl"><p class="first">الاهتمام بالصحة لا يعرف حدودًا.</p>     <p>اتجهت NFOOD إلى مكونات كانت منذ زمن طويل جزءًا من تقاليد العافية، وأعادت تقديمها في صورة هلام عصري بعبوات الأصابع.</p>     <p>بالجمع بين الجينسنغ الأحمر والثوم الأسود والرمان وخبرة NFOOD في صناعة الهلام، نقدم المذاق والقيمة الغذائية وسهولة الاستخدام معًا.</p>     <p>انطلاقًا من شهادة الحلال واحترام الثقافات وأنماط الغذاء المتنوعة، نقدم للناس حول العالم طريقة جديدة وسهلة للعناية بصحتهم كل يوم.</p></div>
+<div class="ar" dir="rtl"><p class="first">الاهتمام بالصحة لا يعرف حدودًا.</p>     <p>اتجهت NFOOD إلى مكونات كانت منذ زمن طويل جزءًا من تقاليد العافية، وأعادت تقديمها في صورة هلام عصري بعبوات الأصابع.</p>     <p>بالجمع بين الجينسنغ الأحمر والثوم الأسود والرمان وخبرة NFOOD في صناعة الهلام، نقدم المذاق والقيمة الغذائية وسهولة الاستخدام معًا.</p>     <p>انطلاقًا من شهادة الحلال واحترام الثقافات وأنماط الغذاء المتنوعة، نقدم للناس حول العالم طريقة جديدة وسهلة للعناية بصحتهم كل يوم.</p></div> <div class="km" lang="km"><p class="first">ការថែទាំសុខភាពមិនមានព្រំដែនទេ។</p> <p>NFOOD បានផ្តោតលើគ្រឿងផ្សំដែលជាផ្នែកនៃប្រពៃណីសុខភាពតាំងពីយូរយារមកហើយ ហើយបានបកស្រាយវាឡើងវិញជាចាហួយដំបងទំនើប។</p> <p>ដោយរួមបញ្ចូលតាំងស៊ីមក្រហម ខ្ទឹមសខ្មៅ និងផ្លែទទឹមជាមួយជំនាញចាហួយដំបងរបស់ NFOOD យើងនាំមកនូវរសជាតិ អាហារូបត្ថម្ភ និងភាពងាយស្រួលរួមគ្នា។</p> <p>ផ្អែកលើវិញ្ញាបនបត្រហាឡាល់ និងការគោរពវប្បធម៌ និងរបបអាហារចម្រុះ យើងផ្តល់ជូនមនុស្សនៅជុំវិញពិភពលោកនូវវិធីថ្មី និងងាយស្រួលក្នុងការថែទាំសុខភាពរៀងរាល់ថ្ងៃ។</p></div>
 </section>
 
 <img src="img/promise.webp" alt="A woman holding the Red Ginseng, Black Garlic and Queen's Choice jelly boxes" width="1000" height="1415" loading="lazy">
@@ -238,40 +243,40 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
   <p class="sub ko">원료에서 제조까지, 신뢰를 담다.</p>
   <p class="sub tr">Her Stickte Kalite ve Güven.</p>
 <p class="sub zh">每一条都承载品质与信赖。</p>
-<p class="sub ar" dir="rtl">الجودة والثقة في كل عبوة.</p>
+<p class="sub ar" dir="rtl">الجودة والثقة في كل عبوة.</p> <p class="sub km" lang="km">គុណភាព និងការទុកចិត្តក្នុងគ្រប់ដំបង។</p>
   <ul class="vals">
     <li><i>I.</i><div><b class="en">Halal Certified</b><b class="ko">할랄 인증</b><b class="tr">Helal Sertifikalı</b>
 <b class="zh">清真认证</b>
-<b class="ar" dir="rtl">حاصل على شهادة الحلال</b>
+<b class="ar" dir="rtl">حاصل على شهادة الحلال</b> <b class="km" lang="km">មានវិញ្ញាបនបត្រហាឡាល់</b>
       <span class="en">Certified Halal and Indonesia Halal, with respect for diverse cultures and diets.</span>
       <span class="ko">할랄 인증과 인도네시아 할랄 인증을 모두 획득하여 다양한 문화와 식생활을 고려합니다.</span>
       <span class="tr">Helal ve Endonezya Helal sertifikalarıyla farklı kültür ve beslenme alışkanlıklarını gözetir.</span>
 <span class="zh">获得清真认证及印度尼西亚清真认证，尊重多元文化与饮食习惯。</span>
-<span class="ar" dir="rtl">حاصل على شهادة الحلال وشهادة الحلال الإندونيسية، مع احترام الثقافات وأنماط الغذاء المتنوعة.</span></div></li>
+<span class="ar" dir="rtl">حاصل على شهادة الحلال وشهادة الحلال الإندونيسية، مع احترام الثقافات وأنماط الغذاء المتنوعة.</span> <span class="km" lang="km">មានវិញ្ញាបនបត្រហាឡាល់ និងហាឡាល់ឥណ្ឌូណេស៊ី ដោយគោរពវប្បធម៌ និងរបបអាហារចម្រុះ។</span></div></li>
     <li><i>II.</i><div><b class="en">Key Wellness Ingredients</b><b class="ko">엄선된 건강 원료</b><b class="tr">Özenle Seçilmiş İçerikler</b>
 <b class="zh">精选健康原料</b>
-<b class="ar" dir="rtl">مكونات صحية أساسية</b>
+<b class="ar" dir="rtl">مكونات صحية أساسية</b> <b class="km" lang="km">គ្រឿងផ្សំសុខភាពសំខាន់ៗ</b>
       <span class="en">Made with ingredients valued in wellness care, keeping their own character and flavor.</span>
       <span class="ko">건강관리에 활용되는 원료를 사용하여 원료 고유의 가치와 풍미를 담았습니다.</span>
       <span class="tr">Sağlıklı yaşamda değer verilen içeriklerle, her birinin kendine özgü niteliği ve lezzetiyle üretilir.</span>
 <span class="zh">采用在健康管理中备受重视的原料，保留其独特的价值与风味。</span>
-<span class="ar" dir="rtl">مصنوع من مكونات تحظى بالتقدير في العناية بالصحة، مع الحفاظ على طابعها ونكهتها.</span></div></li>
+<span class="ar" dir="rtl">مصنوع من مكونات تحظى بالتقدير في العناية بالصحة، مع الحفاظ على طابعها ونكهتها.</span> <span class="km" lang="km">ផលិតពីគ្រឿងផ្សំដែលត្រូវបានគេឱ្យតម្លៃក្នុងការថែទាំសុខភាព ដោយរក្សាលក្ខណៈ និងរសជាតិដើមរបស់វា។</span></div></li>
     <li><i>III.</i><div><b class="en">Manufacturing Expertise</b><b class="ko">전문 제조 기술</b><b class="tr">Üretim Uzmanlığı</b>
 <b class="zh">专业制造技术</b>
-<b class="ar" dir="rtl">خبرة في التصنيع</b>
+<b class="ar" dir="rtl">خبرة في التصنيع</b> <b class="km" lang="km">ជំនាញផលិតកម្ម</b>
       <span class="en">Developed with NFOOD's stick jelly manufacturing technology and formulation know-how.</span>
       <span class="ko">엔푸드의 스틱 젤리 제조 기술과 원료 배합 노하우를 바탕으로 제품을 개발합니다.</span>
       <span class="tr">NFOOD'un stick jöle üretim teknolojisi ve formülasyon bilgi birikimiyle geliştirilir.</span>
 <span class="zh">依托 NFOOD 的条状果冻制造技术与配方经验研发而成。</span>
-<span class="ar" dir="rtl">طُوّر بتقنية NFOOD في تصنيع الهلام بعبوات الأصابع وخبرتها في التركيبات.</span></div></li>
+<span class="ar" dir="rtl">طُوّر بتقنية NFOOD في تصنيع الهلام بعبوات الأصابع وخبرتها في التركيبات.</span> <span class="km" lang="km">អភិវឌ្ឍដោយបច្ចេកវិទ្យាផលិតចាហួយដំបង និងចំណេះដឹងរៀបចំរូបមន្តរបស់ NFOOD។</span></div></li>
     <li><i>IV.</i><div><b class="en">Everyday Convenience</b><b class="ko">간편한 섭취</b><b class="tr">Günlük Kolaylık</b>
 <b class="zh">便捷日常</b>
-<b class="ar" dir="rtl">سهولة يومية</b>
+<b class="ar" dir="rtl">سهولة يومية</b> <b class="km" lang="km">ភាពងាយស្រួលប្រចាំថ្ងៃ</b>
       <span class="en">An easy-to-carry stick jelly that makes daily wellness simple.</span>
       <span class="ko">휴대와 섭취가 편리한 스틱 젤리 형태로 일상 속 건강관리에 편의성을 더합니다.</span>
       <span class="tr">Kolay taşınan stick jöle formuyla günlük sağlık rutinine pratiklik katar.</span>
 <span class="zh">便于携带的条状果冻，让日常健康管理更简单。</span>
-<span class="ar" dir="rtl">هلام بعبوات أصابع سهل الحمل يجعل العناية اليومية بالصحة أبسط.</span></div></li>
+<span class="ar" dir="rtl">هلام بعبوات أصابع سهل الحمل يجعل العناية اليومية بالصحة أبسط.</span> <span class="km" lang="km">ចាហួយដំបងងាយស្រួលយកតាមខ្លួន ដែលធ្វើឱ្យការថែទាំសុខភាពប្រចាំថ្ងៃកាន់តែសាមញ្ញ។</span></div></li>
   </ul>
 </section>
 
@@ -282,30 +287,30 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <a href="#black-garlic"><img class="set" src="img/set-bg.webp" alt="Black Garlic Jelly box and stick" width="520" height="703" loading="lazy"><img class="nm" style="width:81.3%" src="img/n-bg.webp" alt="Black Garlic" width="571" height="151" loading="lazy">
       <small class="en">Black Garlic</small><small class="ko">흑마늘</small><small class="tr">Siyah Sarımsak</small>
 <small class="zh">黑蒜</small>
-<small class="ar" dir="rtl">الثوم الأسود</small>
+<small class="ar" dir="rtl">الثوم الأسود</small> <small class="km" lang="km">ខ្ទឹមសខ្មៅ</small>
       <span class="chip c-bg"><span class="en">Vitality &amp; Wellness</span><span class="ko">활력과 건강관리</span><span class="tr">Zindelik ve Sağlık</span>
 <span class="zh">活力与健康</span>
-<span class="ar" dir="rtl">الحيوية والعافية</span></span></a>
+<span class="ar" dir="rtl">الحيوية والعافية</span> <span class="km" lang="km">ភាពរស់រវើក និងសុខភាព</span></span></a>
     <a href="#red-ginseng"><img class="set" src="img/set-rg.webp" alt="Red Ginseng Jelly box and stick" width="520" height="687" loading="lazy"><img class="nm" style="width:82.1%" src="img/n-rg.webp" alt="Red Ginseng" width="576" height="151" loading="lazy">
       <small class="en">Red Ginseng</small><small class="ko">홍삼</small><small class="tr">Kırmızı Ginseng</small>
 <small class="zh">红参</small>
-<small class="ar" dir="rtl">الجينسنغ الأحمر</small>
+<small class="ar" dir="rtl">الجينسنغ الأحمر</small> <small class="km" lang="km">តាំងស៊ីមក្រហម</small>
       <span class="chip c-rg"><span class="en">Daily Wellness</span><span class="ko">일상 건강관리</span><span class="tr">Günlük Sağlık</span>
 <span class="zh">日常健康</span>
-<span class="ar" dir="rtl">العافية اليومية</span></span></a>
+<span class="ar" dir="rtl">العافية اليومية</span> <span class="km" lang="km">សុខភាពប្រចាំថ្ងៃ</span></span></a>
     <a href="#queens-choice"><img class="set" src="img/set-qc.webp" alt="Queen's Choice Jelly box and stick" width="520" height="694" loading="lazy"><img class="nm" src="img/n-qc.webp" alt="Queen's Choice" width="702" height="151" loading="lazy">
       <small class="en">Queen's Choice</small><small class="ko">퀸즈초이스</small><small class="tr">Queen's Choice</small>
 <small class="zh">Queen's Choice</small>
-<small class="ar" dir="rtl">Queen's Choice</small>
+<small class="ar" dir="rtl">Queen's Choice</small> <small class="km" lang="km">Queen's Choice</small>
       <span class="chip c-qc"><span class="en">Skin Health &amp; Beauty</span><span class="ko">피부 건강과 뷰티</span><span class="tr">Cilt Sağlığı ve Güzellik</span>
 <span class="zh">肌肤健康与美丽</span>
-<span class="ar" dir="rtl">صحة البشرة والجمال</span></span></a>
+<span class="ar" dir="rtl">صحة البشرة والجمال</span> <span class="km" lang="km">សុខភាពស្បែក និងសម្រស់</span></span></a>
   </div>
   <p class="enjoy en">How to enjoy: one stick a day, straight from the pack. No water needed.</p>
   <p class="enjoy ko">섭취 방법: 하루 1포, 물 없이 그대로 드세요.</p>
   <p class="enjoy tr">Kullanım: Günde bir stick, sudan gerek kalmadan doğrudan tüketin.</p>
 <p class="enjoy zh">食用方法：每天一条，开袋即食，无需用水。</p>
-<p class="enjoy ar" dir="rtl">طريقة الاستخدام: عبوة واحدة يوميًا مباشرة من الكيس، دون الحاجة إلى الماء.</p>
+<p class="enjoy ar" dir="rtl">طريقة الاستخدام: عبوة واحدة يوميًا مباشرة من الكيس، دون الحاجة إلى الماء.</p> <p class="enjoy km" lang="km">របៀបញ៉ាំ៖ មួយដំបងក្នុងមួយថ្ងៃ ញ៉ាំផ្ទាល់ពីកញ្ចប់។ មិនចាំបាច់ប្រើទឹក។</p>
 </section>
 
 <!-- BLACK GARLIC -->
@@ -315,13 +320,13 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <h3><img class="ttl" src="img/t-bg.webp" alt="Black Garlic" width="755" height="187" loading="lazy"></h3>
     <p class="kn en">Black Garlic Jelly</p><p class="kn ko">흑마늘 젤리</p><p class="kn tr">Siyah Sarımsak Jölesi</p>
 <p class="kn zh">黑蒜果冻</p>
-<p class="kn ar" dir="rtl">هلام الثوم الأسود</p>
+<p class="kn ar" dir="rtl">هلام الثوم الأسود</p> <p class="kn km" lang="km">ចាហួយខ្ទឹមសខ្មៅ</p>
     <p class="tag">Naturally Deep, Naturally Rich</p>
     <p class="tagl en">Deep wellness value, shaped by time.</p>
     <p class="tagl ko">시간이 만들어낸 깊은 건강의 가치</p>
     <p class="tagl tr">Zamanın şekillendirdiği derin bir değer.</p>
 <p class="tagl zh">时间造就的深层健康价值。</p>
-<p class="tagl ar" dir="rtl">قيمة صحية عميقة صاغها الزمن.</p>
+<p class="tagl ar" dir="rtl">قيمة صحية عميقة صاغها الزمن.</p> <p class="tagl km" lang="km">គុណតម្លៃសុខភាពដ៏ជ្រាលជ្រៅ ដែលបង្កើតឡើងដោយពេលវេលា។</p>
     <div class="en"><p class="lede">Black garlic gains its deep flavor through time and aging.</p>
       <p class="desc">Black Garlic Jelly is a premium stick jelly made with black garlic as its key ingredient, developed with daily vitality and wellness in mind. Focusing on beneficial compounds such as polyphenols and S-allyl cysteine, it captures the ingredient's true value and rich flavor. Black garlic, now easy to enjoy in a convenient stick jelly.</p></div>
     <div class="ko"><p class="lede">시간과 숙성을 통해 깊은 풍미를 완성하는 흑마늘</p>
@@ -329,12 +334,12 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <div class="tr"><p class="lede">Siyah sarımsak, zaman ve olgunlaştırma süreciyle derin lezzetine kavuşur.</p>
       <p class="desc">Siyah Sarımsak Jölesi, siyah sarımsağın temel bileşen olarak kullanıldığı, günlük zindelik ve sağlık göz önünde bulundurularak geliştirilmiş premium bir stick jöledir. Polifenoller ve S-alil sistein gibi değerli bileşenlere odaklanarak içeriğin özünü ve zengin lezzetini korur. Siyah sarımsak artık pratik stick jöle formunda kolayca tüketilebilir.</p></div>
 <div class="zh"><p class="lede">黑蒜在时间与熟成中形成浓郁的风味。</p>       <p class="desc">黑蒜果冻是以黑蒜为主要原料的高端条状果冻，专为日常活力与健康而开发。我们关注多酚、S-烯丙基半胱氨酸等有益成分，保留原料本身的价值与丰富风味。如今，黑蒜也能以便捷的条状果冻轻松享用。</p></div>
-<div class="ar" dir="rtl"><p class="lede">يكتسب الثوم الأسود نكهته العميقة مع الوقت والتعتيق.</p>       <p class="desc">هلام الثوم الأسود هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الثوم الأسود، طُوّر مع مراعاة الحيوية والعافية اليومية. يركّز على مركبات مفيدة مثل البوليفينولات وS-أليل سيستئين، ويحافظ على القيمة الحقيقية للمكوّن ونكهته الغنية. الثوم الأسود، صار الآن سهل الاستمتاع به في عبوة هلام عملية.</p></div>
+<div class="ar" dir="rtl"><p class="lede">يكتسب الثوم الأسود نكهته العميقة مع الوقت والتعتيق.</p>       <p class="desc">هلام الثوم الأسود هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الثوم الأسود، طُوّر مع مراعاة الحيوية والعافية اليومية. يركّز على مركبات مفيدة مثل البوليفينولات وS-أليل سيستئين، ويحافظ على القيمة الحقيقية للمكوّن ونكهته الغنية. الثوم الأسود، صار الآن سهل الاستمتاع به في عبوة هلام عملية.</p></div> <div class="km" lang="km"><p class="lede">ខ្ទឹមសខ្មៅទទួលបានរសជាតិដ៏ជ្រាលជ្រៅតាមរយៈពេលវេលា និងការបង្កាត់។</p> <p class="desc">ចាហួយខ្ទឹមសខ្មៅ គឺជាចាហួយដំបងលំដាប់ខ្ពស់ដែលមានខ្ទឹមសខ្មៅជាគ្រឿងផ្សំសំខាន់ អភិវឌ្ឍឡើងដោយគិតពីភាពរស់រវើក និងសុខភាពប្រចាំថ្ងៃ។ ដោយផ្តោតលើសមាសធាតុមានប្រយោជន៍ដូចជា ប៉ូលីហ្វេណុល និង S-allyl cysteine វារក្សាគុណតម្លៃពិត និងរសជាតិសម្បូរបែបនៃគ្រឿងផ្សំ។ ឥឡូវនេះ ខ្ទឹមសខ្មៅអាចញ៉ាំបានយ៉ាងងាយស្រួលក្នុងទម្រង់ចាហួយដំបង។</p></div>
     <p class="net en">105 g (15 g × 7 sticks) / 231 kcal</p>
     <p class="net ko">105g (15g × 7포) / 231kcal</p>
     <p class="net tr">105 g (15 g × 7 stick) / 231 kcal</p>
 <p class="net zh">105 g（15 g × 7 条）/ 231 kcal</p>
-<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 231 سعرة حرارية</p>
+<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 231 سعرة حرارية</p> <p class="net km" lang="km">105 g (15 g × 7 ដំបង) / 231 kcal</p>
   </div>
 </section>
 <div class="duo"><img src="img/bg-l1.webp" alt="A woman enjoying a Black Garlic Jelly stick" width="800" height="1132" loading="lazy"><img src="img/bg-l2.webp" alt="A woman on a sofa with a Black Garlic Jelly stick" width="800" height="1131" loading="lazy"></div>
@@ -346,13 +351,13 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <h3><img class="ttl" src="img/t-rg.webp" alt="Red Ginseng" width="767" height="224" loading="lazy"></h3>
     <p class="kn en">Red Ginseng Jelly</p><p class="kn ko">홍삼 젤리</p><p class="kn tr">Kırmızı Ginseng Jölesi</p>
 <p class="kn zh">红参果冻</p>
-<p class="kn ar" dir="rtl">هلام الجينسنغ الأحمر</p>
+<p class="kn ar" dir="rtl">هلام الجينسنغ الأحمر</p> <p class="kn km" lang="km">ចាហួយតាំងស៊ីមក្រហម</p>
     <p class="tag">Rooted in Vitality</p>
     <p class="tagl en">Vitality that begins in Korean tradition.</p>
     <p class="tagl ko">한국의 전통에서 시작되는 활력</p>
     <p class="tagl tr">Kore geleneğinden gelen canlılık.</p>
 <p class="tagl zh">源自韩国传统的活力。</p>
-<p class="tagl ar" dir="rtl">حيوية تبدأ من التقاليد الكورية.</p>
+<p class="tagl ar" dir="rtl">حيوية تبدأ من التقاليد الكورية.</p> <p class="tagl km" lang="km">ភាពរស់រវើកដែលចាប់ផ្តើមពីប្រពៃណីកូរ៉េ។</p>
     <div class="en"><p class="lede">Red ginseng has long been part of Korea's wellness culture.</p>
       <p class="desc">Red Ginseng Jelly is a premium stick jelly made with Korean red ginseng as its key ingredient, developed with daily vitality and wellness in mind. Focusing on ginsenosides, the signature compounds of red ginseng, it captures the ingredient's deep flavor and nutrition in an easy format. A traditional wellness ingredient, reimagined as a modern stick jelly for every day.</p></div>
     <div class="ko"><p class="lede">오랜 시간 한국의 건강관리 문화와 함께해 온 홍삼</p>
@@ -360,12 +365,12 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <div class="tr"><p class="lede">Kırmızı ginseng, uzun zamandır Kore'nin sağlıklı yaşam kültürünün bir parçasıdır.</p>
       <p class="desc">Kırmızı Ginseng Jölesi, Kore kırmızı ginsenginin temel bileşen olarak kullanıldığı, günlük zindelik ve sağlık göz önünde bulundurularak geliştirilmiş premium bir stick jöledir. Kırmızı ginsengin karakteristik bileşenleri olan ginsenozitlere odaklanarak yoğun lezzetini ve besin değerini pratik bir formda sunar. Geleneksel bir sağlık bileşeni, her gün için modern bir stick jöle olarak yeniden yorumlandı.</p></div>
 <div class="zh"><p class="lede">红参长期以来一直是韩国健康文化的一部分。</p>       <p class="desc">红参果冻是以韩国红参为主要原料的高端条状果冻，专为日常活力与健康而开发。我们关注红参的代表性成分人参皂苷，以便捷的形式保留红参浓郁的风味与营养。传统健康原料，重新诠释为每天都能享用的现代条状果冻。</p></div>
-<div class="ar" dir="rtl"><p class="lede">الجينسنغ الأحمر جزء من ثقافة العافية الكورية منذ زمن طويل.</p>       <p class="desc">هلام الجينسنغ الأحمر هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الجينسنغ الأحمر الكوري، طُوّر مع مراعاة الحيوية والعافية اليومية. يركّز على الجينسينوسيدات، المركبات المميزة للجينسنغ الأحمر، ويقدم نكهته العميقة وقيمته الغذائية بشكل سهل. مكوّن صحي تقليدي، أُعيد تقديمه في هلام عصري لكل يوم.</p></div>
+<div class="ar" dir="rtl"><p class="lede">الجينسنغ الأحمر جزء من ثقافة العافية الكورية منذ زمن طويل.</p>       <p class="desc">هلام الجينسنغ الأحمر هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الجينسنغ الأحمر الكوري، طُوّر مع مراعاة الحيوية والعافية اليومية. يركّز على الجينسينوسيدات، المركبات المميزة للجينسنغ الأحمر، ويقدم نكهته العميقة وقيمته الغذائية بشكل سهل. مكوّن صحي تقليدي، أُعيد تقديمه في هلام عصري لكل يوم.</p></div> <div class="km" lang="km"><p class="lede">តាំងស៊ីមក្រហមជាផ្នែកនៃវប្បធម៌សុខភាពកូរ៉េតាំងពីយូរយារមកហើយ។</p> <p class="desc">ចាហួយតាំងស៊ីមក្រហម គឺជាចាហួយដំបងលំដាប់ខ្ពស់ដែលមានតាំងស៊ីមក្រហមកូរ៉េជាគ្រឿងផ្សំសំខាន់ អភិវឌ្ឍឡើងដោយគិតពីភាពរស់រវើក និងសុខភាពប្រចាំថ្ងៃ។ ដោយផ្តោតលើជីនសេណូស៊ីត ដែលជាសមាសធាតុលេចធ្លោនៃតាំងស៊ីមក្រហម វារក្សារសជាតិដ៏ជ្រាលជ្រៅ និងអាហារូបត្ថម្ភក្នុងទម្រង់ងាយស្រួល។ គ្រឿងផ្សំសុខភាពប្រពៃណី បកស្រាយឡើងវិញជាចាហួយដំបងទំនើបសម្រាប់រៀងរាល់ថ្ងៃ។</p></div>
     <p class="net en">105 g (15 g × 7 sticks) / 196 kcal</p>
     <p class="net ko">105g (15g × 7포) / 196kcal</p>
     <p class="net tr">105 g (15 g × 7 stick) / 196 kcal</p>
 <p class="net zh">105 g（15 g × 7 条）/ 196 kcal</p>
-<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 196 سعرة حرارية</p>
+<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 196 سعرة حرارية</p> <p class="net km" lang="km">105 g (15 g × 7 ដំបង) / 196 kcal</p>
   </div>
 </section>
 <div class="duo"><img src="img/rg-l1.webp" alt="A woman holding a Red Ginseng Jelly stick and box" width="800" height="1132" loading="lazy"><img src="img/rg-l2.webp" alt="A woman in a kitchen enjoying a Red Ginseng Jelly stick" width="800" height="1131" loading="lazy"></div>
@@ -377,13 +382,13 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <h3><img class="ttl" src="img/t-qc.webp" alt="Queen's Choice" width="800" height="172" loading="lazy"></h3>
     <p class="kn en">Queen's Choice Jelly</p><p class="kn ko">퀸즈초이스 젤리</p><p class="kn tr">Queen's Choice Jölesi</p>
 <p class="kn zh">Queen's Choice 果冻</p>
-<p class="kn ar" dir="rtl">هلام Queen's Choice</p>
+<p class="kn ar" dir="rtl">هلام Queen's Choice</p> <p class="kn km" lang="km">ចាហួយ Queen's Choice</p>
     <p class="tag">Beauty Begins Within</p>
     <p class="tagl en">Beauty that begins from within.</p>
     <p class="tagl ko">내면에서 시작되는 아름다움</p>
     <p class="tagl tr">İçeriden başlayan güzellik.</p>
 <p class="tagl zh">由内而外的美丽。</p>
-<p class="tagl ar" dir="rtl">جمال يبدأ من الداخل.</p>
+<p class="tagl ar" dir="rtl">جمال يبدأ من الداخل.</p> <p class="tagl km" lang="km">សម្រស់ដែលចាប់ផ្តើមពីខាងក្នុង។</p>
     <div class="en"><p class="lede">Natural beauty begins with a healthy daily life.</p>
       <p class="desc">Queen's Choice Jelly is a premium stick jelly made with pomegranate as its key ingredient, developed with women's wellness and beauty in mind. Focusing on compounds such as polyphenols and ellagic acid, it captures pomegranate's nutrition and its refreshing, rich flavor. A new everyday wellness habit for those who care about both health and beauty.</p></div>
     <div class="ko"><p class="lede">건강한 일상에서 시작되는 자연스러운 아름다움</p>
@@ -391,12 +396,12 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <div class="tr"><p class="lede">Doğal güzellik, sağlıklı bir günlük yaşamla başlar.</p>
       <p class="desc">Queen's Choice Jölesi, narın temel bileşen olarak kullanıldığı, kadın sağlığı ve güzelliği göz önünde bulundurularak geliştirilmiş premium bir stick jöledir. Polifenoller ve ellajik asit gibi bileşenlere odaklanarak narın besin değerini ve ferahlatıcı, zengin lezzetini sunar. Sağlığı ve güzelliği birlikte önemseyenler için yeni bir günlük sağlıklı yaşam alışkanlığı.</p></div>
 <div class="zh"><p class="lede">自然之美，始于健康的日常生活。</p>       <p class="desc">Queen's Choice 果冻是以石榴为主要原料的高端条状果冻，专为女性健康与美丽而开发。我们关注多酚、鞣花酸等成分，保留石榴的营养与清爽浓郁的风味。为同时关注健康与美丽的你，带来全新的日常健康习惯。</p></div>
-<div class="ar" dir="rtl"><p class="lede">الجمال الطبيعي يبدأ بحياة يومية صحية.</p>       <p class="desc">هلام Queen's Choice هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الرمان، طُوّر مع مراعاة صحة المرأة وجمالها. يركّز على مركبات مثل البوليفينولات وحمض الإيلاجيك، ويقدم القيمة الغذائية للرمان ونكهته المنعشة الغنية. عادة يومية جديدة للعافية لمن يهتم بالصحة والجمال معًا.</p></div>
+<div class="ar" dir="rtl"><p class="lede">الجمال الطبيعي يبدأ بحياة يومية صحية.</p>       <p class="desc">هلام Queen's Choice هلام فاخر بعبوات الأصابع مكوّنه الرئيسي الرمان، طُوّر مع مراعاة صحة المرأة وجمالها. يركّز على مركبات مثل البوليفينولات وحمض الإيلاجيك، ويقدم القيمة الغذائية للرمان ونكهته المنعشة الغنية. عادة يومية جديدة للعافية لمن يهتم بالصحة والجمال معًا.</p></div> <div class="km" lang="km"><p class="lede">សម្រស់ធម្មជាតិចាប់ផ្តើមពីជីវិតប្រចាំថ្ងៃដែលមានសុខភាពល្អ។</p> <p class="desc">ចាហួយ Queen's Choice គឺជាចាហួយដំបងលំដាប់ខ្ពស់ដែលមានផ្លែទទឹមជាគ្រឿងផ្សំសំខាន់ អភិវឌ្ឍឡើងដោយគិតពីសុខភាព និងសម្រស់របស់ស្ត្រី។ ដោយផ្តោតលើសមាសធាតុដូចជា ប៉ូលីហ្វេណុល និងអាស៊ីតអេឡាជិក វារក្សាអាហារូបត្ថម្ភ និងរសជាតិស្រស់ស្រាយ សម្បូរបែបនៃផ្លែទទឹម។ ទម្លាប់សុខភាពប្រចាំថ្ងៃថ្មីមួយ សម្រាប់អ្នកដែលយកចិត្តទុកដាក់ទាំងសុខភាព និងសម្រស់។</p></div>
     <p class="net en">105 g (15 g × 7 sticks) / 278 kcal</p>
     <p class="net ko">105g (15g × 7포) / 278kcal</p>
     <p class="net tr">105 g (15 g × 7 stick) / 278 kcal</p>
 <p class="net zh">105 g（15 g × 7 条）/ 278 kcal</p>
-<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 278 سعرة حرارية</p>
+<p class="net ar" dir="rtl">105 غ (15 غ × 7 عبوات) / 278 سعرة حرارية</p> <p class="net km" lang="km">105 g (15 g × 7 ដំបង) / 278 kcal</p>
   </div>
 </section>
 <div class="duo"><img src="img/qc-l1.webp" alt="A woman holding a Queen's Choice Jelly stick and box" width="800" height="1132" loading="lazy"><img src="img/qc-l2.webp" alt="A woman enjoying a Queen's Choice Jelly stick" width="800" height="1131" loading="lazy"></div>
@@ -407,24 +412,24 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
   <p class="sub ko">건강을 위해 만들고, 인증으로 신뢰를 더하다</p>
   <p class="sub tr">Sağlık İçin Üretildi, Güven İçin Sertifikalandı.</p>
 <p class="sub zh">为健康而生，以认证赢得信赖。</p>
-<p class="sub ar" dir="rtl">صُنع للعافية، ومُعتمد للثقة.</p>
+<p class="sub ar" dir="rtl">صُنع للعافية، ومُعتمد للثقة.</p> <p class="sub km" lang="km">ផលិតដើម្បីសុខភាព បញ្ជាក់ដើម្បីការទុកចិត្ត។</p>
   <ul class="nums">
     <li><b>20+</b><span class="en">Years of manufacturing experience</span><span class="ko">년 이상의 제조 경험</span><span class="tr">Yıllık üretim deneyimi</span>
 <span class="zh">年制造经验</span>
-<span class="ar" dir="rtl">عامًا من الخبرة في التصنيع</span></li>
+<span class="ar" dir="rtl">عامًا من الخبرة في التصنيع</span> <span class="km" lang="km">ឆ្នាំនៃបទពិសោធន៍ផលិតកម្ម</span></li>
     <li><b class="en">Own factory</b><b class="ko">자체 공장</b><b class="tr">Kendi fabrikamız</b>
 <b class="zh">自有工厂</b>
-<b class="ar" dir="rtl">مصنع خاص بنا</b><span class="en">Production facility in South Korea</span><span class="ko">대한민국 내 생산시설 운영</span><span class="tr">Güney Kore'deki üretim tesisimiz</span>
+<b class="ar" dir="rtl">مصنع خاص بنا</b> <b class="km" lang="km">រោងចក្រផ្ទាល់ខ្លួន</b><span class="en">Production facility in South Korea</span><span class="ko">대한민국 내 생산시설 운영</span><span class="tr">Güney Kore'deki üretim tesisimiz</span>
 <span class="zh">韩国本土生产设施</span>
-<span class="ar" dir="rtl">منشأة إنتاج في كوريا الجنوبية</span></li>
+<span class="ar" dir="rtl">منشأة إنتاج في كوريا الجنوبية</span> <span class="km" lang="km">រោងចក្រផលិតនៅកូរ៉េខាងត្បូង</span></li>
     <li><b>300,000</b><span class="en">Sticks per day production capacity</span><span class="ko">포, 일일 생산 능력</span><span class="tr">Günlük stick üretim kapasitesi</span>
 <span class="zh">条日产能</span>
-<span class="ar" dir="rtl">عبوة يوميًا (الطاقة الإنتاجية)</span></li>
+<span class="ar" dir="rtl">عبوة يوميًا (الطاقة الإنتاجية)</span> <span class="km" lang="km">ដំបងក្នុងមួយថ្ងៃ (សមត្ថភាពផលិត)</span></li>
     <li><b class="en">In-house</b><b class="ko">자체 운영</b><b class="tr">Kurum içi</b>
 <b class="zh">自主运营</b>
-<b class="ar" dir="rtl">داخل الشركة</b><span class="en">R&amp;D and quality control</span><span class="ko">연구개발 및 품질관리</span><span class="tr">Ar-Ge ve kalite kontrol</span>
+<b class="ar" dir="rtl">داخل الشركة</b> <b class="km" lang="km">ដំណើរការដោយខ្លួនឯង</b><span class="en">R&amp;D and quality control</span><span class="ko">연구개발 및 품질관리</span><span class="tr">Ar-Ge ve kalite kontrol</span>
 <span class="zh">研发与品质管理</span>
-<span class="ar" dir="rtl">البحث والتطوير ومراقبة الجودة</span></li>
+<span class="ar" dir="rtl">البحث والتطوير ومراقبة الجودة</span> <span class="km" lang="km">ការស្រាវជ្រាវ អភិវឌ្ឍ និងត្រួតពិនិត្យគុណភាព</span></li>
   </ul>
   <div class="certs">
     <figure><img src="img/c-gmp.webp" alt="GMP mark" width="240" height="240" loading="lazy"><figcaption>GMP</figcaption></figure>
@@ -432,21 +437,21 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <figure><img src="img/c-iso.webp" alt="ISO 22000 mark" width="240" height="240" loading="lazy"><figcaption>ISO 22000</figcaption></figure>
     <figure><img src="img/c-kmf.webp" alt="Korea Muslim Federation Halal Committee mark" width="240" height="240" loading="lazy"><figcaption><span class="en">KMF Halal</span><span class="ko">KMF 할랄</span><span class="tr">KMF Helal</span>
 <span class="zh">KMF 清真</span>
-<span class="ar" dir="rtl">حلال KMF</span></figcaption></figure>
+<span class="ar" dir="rtl">حلال KMF</span> <span class="km" lang="km">ហាឡាល់ KMF</span></figcaption></figure>
     <figure><img src="img/c-idn.webp" alt="Halal Indonesia mark" width="240" height="240" loading="lazy"><figcaption><span class="en">Indonesia Halal</span><span class="ko">인도네시아 할랄</span><span class="tr">Endonezya Helal</span>
 <span class="zh">印度尼西亚清真</span>
-<span class="ar" dir="rtl">حلال إندونيسيا</span></figcaption></figure>
+<span class="ar" dir="rtl">حلال إندونيسيا</span> <span class="km" lang="km">ហាឡាល់ឥណ្ឌូណេស៊ី</span></figcaption></figure>
   </div>
   <p class="small en">All three jellies are Halal and Indonesia Halal certified, produced with ingredients and processes that meet Halal standards.</p>
   <p class="small ko">젤리 3종 모두 할랄 인증과 인도네시아 할랄 인증을 획득하였으며, 할랄 기준에 부합하는 원료와 제조공정으로 생산됩니다.</p>
   <p class="small tr">Üç jölenin tamamı Helal ve Endonezya Helal sertifikalıdır; helal standartlarına uygun hammaddeler ve süreçlerle üretilir.</p>
 <p class="small zh">三款果冻均获得清真认证及印度尼西亚清真认证，采用符合清真标准的原料和工艺生产。</p>
-<p class="small ar" dir="rtl">أنواع الهلام الثلاثة حاصلة على شهادة الحلال وشهادة الحلال الإندونيسية، وتُنتج بمكونات وعمليات تستوفي معايير الحلال.</p>
+<p class="small ar" dir="rtl">أنواع الهلام الثلاثة حاصلة على شهادة الحلال وشهادة الحلال الإندونيسية، وتُنتج بمكونات وعمليات تستوفي معايير الحلال.</p> <p class="small km" lang="km">ចាហួយទាំងបីប្រភេទមានវិញ្ញាបនបត្រហាឡាល់ និងហាឡាល់ឥណ្ឌូណេស៊ី ផលិតដោយគ្រឿងផ្សំ និងដំណើរការដែលបំពេញតាមស្តង់ដារហាឡាល់។</p>
   <p class="small en" style="margin:0"><b>Export documents available:</b> Certificate of Origin, Health Certificate, Free Sale Certificate, COA.</p>
   <p class="small ko" style="margin:0"><b>수출 서류 제공:</b> 원산지증명서, 위생증명서, 자유판매증명서, 시험성적서(COA)</p>
   <p class="small tr" style="margin:0"><b>Sağlanan ihracat belgeleri:</b> Menşe Şahadetnamesi, Sağlık Sertifikası, Serbest Satış Sertifikası, Analiz Sertifikası (COA).</p>
 <p class="small zh" style="margin:0"><b>可提供出口文件：</b>原产地证明、卫生证书、自由销售证明、检验报告（COA）。</p>
-<p class="small ar" style="margin:0" dir="rtl"><b>وثائق التصدير المتاحة:</b> شهادة المنشأ، الشهادة الصحية، شهادة البيع الحر، شهادة التحليل (COA).</p>
+<p class="small ar" style="margin:0" dir="rtl"><b>وثائق التصدير المتاحة:</b> شهادة المنشأ، الشهادة الصحية، شهادة البيع الحر، شهادة التحليل (COA).</p> <p class="small km" style="margin:0" lang="km"><b>ឯកសារនាំចេញដែលមាន៖</b> វិញ្ញាបនបត្រប្រភពដើម វិញ្ញាបនបត្រសុខភាព វិញ្ញាបនបត្រលក់សេរី COA។</p>
 </section>
 
 <section class="band fade" id="oem" style="padding-top:12px">
@@ -455,57 +460,57 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
   <p class="sub ko">당신의 제품을, 엔푸드의 기술로.</p>
   <p class="sub tr">Sizin Ürününüz, Bizim Uzmanlığımız.</p>
 <p class="sub zh">您的产品，我们的专业。</p>
-<p class="sub ar" dir="rtl">منتجك، بخبرتنا.</p>
+<p class="sub ar" dir="rtl">منتجك، بخبرتنا.</p> <p class="sub km" lang="km">ផលិតផលរបស់អ្នក ជំនាញរបស់យើង។</p>
   <ul class="offer">
     <li><i>I.</i><div><b class="en">Custom formulation</b><b class="ko">맞춤 배합 개발</b><b class="tr">Özel formül geliştirme</b>
 <b class="zh">定制配方</b>
-<b class="ar" dir="rtl">تركيبة مخصصة</b>
+<b class="ar" dir="rtl">تركيبة مخصصة</b> <b class="km" lang="km">រូបមន្តតាមតម្រូវការ</b>
       <span class="en">Beauty, energy, fiber and other concepts. Your specified ingredients can be used after a suitability review.</span>
       <span class="ko">이너뷰티, 에너지, 식이섬유 등 다양한 콘셉트를 개발합니다. 지정 원료도 규격·적합성 검토 후 사용할 수 있습니다.</span>
       <span class="tr">Güzellik, enerji, lif ve diğer konseptler. Belirlediğiniz hammaddeler uygunluk değerlendirmesinden sonra kullanılabilir.</span>
 <span class="zh">美容、能量、膳食纤维等多种概念。您指定的原料经适用性评估后即可使用。</span>
-<span class="ar" dir="rtl">مفاهيم للجمال والطاقة والألياف وغيرها. يمكن استخدام المكونات التي تحددها بعد مراجعة ملاءمتها.</span></div></li>
+<span class="ar" dir="rtl">مفاهيم للجمال والطاقة والألياف وغيرها. يمكن استخدام المكونات التي تحددها بعد مراجعة ملاءمتها.</span> <span class="km" lang="km">គំនិតសម្រស់ ថាមពល ជាតិសរសៃ និងផ្សេងៗទៀត។ គ្រឿងផ្សំដែលអ្នកកំណត់អាចប្រើបាន បន្ទាប់ពីការពិនិត្យភាពសមស្រប។</span></div></li>
     <li><i>II.</i><div><b class="en">Stick formats &amp; MOQ</b><b class="ko">스틱 포장 사양 및 MOQ</b><b class="tr">Stick ambalaj seçenekleri ve MOQ</b>
 <b class="zh">条状包装规格与起订量</b>
-<b class="ar" dir="rtl">أشكال العبوات والحد الأدنى للطلب</b>
+<b class="ar" dir="rtl">أشكال العبوات والحد الأدنى للطلب</b> <b class="km" lang="km">ទម្រង់ដំបង និង MOQ</b>
       <span class="en">Three-side sealed 10–60 g, MOQ 60,000 sticks<br>Back-sealed 10–22 g, MOQ 100,000 sticks</span>
       <span class="ko">3면 실링 10–60g, MOQ 6만 포<br>배면 실링 10–22g, MOQ 10만 포</span>
       <span class="tr">Üç kenarı kapalı 10–60 g, MOQ 60.000 stick<br>Arka dikişli 10–22 g, MOQ 100.000 stick</span>
 <span class="zh">三边封 10–60 g，起订量 60,000 条<br>背封 10–22 g，起订量 100,000 条</span>
-<span class="ar" dir="rtl">ختم ثلاثي الجوانب 10–60 غ، الحد الأدنى 60,000 عبوة<br>ختم خلفي 10–22 غ، الحد الأدنى 100,000 عبوة</span></div></li>
+<span class="ar" dir="rtl">ختم ثلاثي الجوانب 10–60 غ، الحد الأدنى 60,000 عبوة<br>ختم خلفي 10–22 غ، الحد الأدنى 100,000 عبوة</span> <span class="km" lang="km">បិទជិតបីជ្រុង 10–60 g, MOQ 60,000 ដំបង<br>បិទជិតខាងក្រោយ 10–22 g, MOQ 100,000 ដំបង</span></div></li>
     <li><i>III.</i><div><b class="en">Sample development</b><b class="ko">샘플 개발</b><b class="tr">Numune geliştirme</b>
 <b class="zh">样品开发</b>
-<b class="ar" dir="rtl">تطوير العينات</b>
+<b class="ar" dir="rtl">تطوير العينات</b> <b class="km" lang="km">ការអភិវឌ្ឍគំរូ</b>
       <span class="en">Trial samples after a feasibility review, generally one round per week.</span>
       <span class="ko">개발 가능성 검토 후 진행하며, 보통 주 1회 샘플 제작이 가능합니다.</span>
       <span class="tr">Uygunluk değerlendirmesinden sonra, genellikle haftada bir deneme numunesi.</span>
 <span class="zh">经可行性评估后制作试样，通常每周可进行一轮。</span>
-<span class="ar" dir="rtl">عينات تجريبية بعد دراسة الجدوى، عادةً جولة واحدة أسبوعيًا.</span></div></li>
+<span class="ar" dir="rtl">عينات تجريبية بعد دراسة الجدوى، عادةً جولة واحدة أسبوعيًا.</span> <span class="km" lang="km">គំរូសាកល្បងបន្ទាប់ពីការពិនិត្យលទ្ធភាព ជាទូទៅម្តងក្នុងមួយសប្តាហ៍។</span></div></li>
     <li><i>IV.</i><div><b class="en">Lead time of about 60 days</b><b class="ko">생산 리드타임 약 60일</b><b class="tr">Yaklaşık 60 gün teslim süresi</b>
 <b class="zh">交货期约 60 天</b>
-<b class="ar" dir="rtl">مدة تسليم تقارب 60 يومًا</b>
+<b class="ar" dir="rtl">مدة تسليم تقارب 60 يومًا</b> <b class="km" lang="km">រយៈពេលដឹកជញ្ជូនប្រហែល 60 ថ្ងៃ</b>
       <span class="en">From order, once the formula and design are approved.</span>
       <span class="ko">배합과 디자인 확정 후 주문 기준입니다.</span>
       <span class="tr">Formül ve tasarım onaylandıktan sonra siparişten itibaren.</span>
 <span class="zh">自配方和设计确认后下单起计算。</span>
-<span class="ar" dir="rtl">من تاريخ الطلب بعد اعتماد التركيبة والتصميم.</span></div></li>
+<span class="ar" dir="rtl">من تاريخ الطلب بعد اعتماد التركيبة والتصميم.</span> <span class="km" lang="km">គិតពីការបញ្ជាទិញ បន្ទាប់ពីរូបមន្ត និងការរចនាត្រូវបានអនុម័ត។</span></div></li>
   </ul>
   <p class="proc en">Development process</p><p class="proc ko">개발 과정</p><p class="proc tr">Geliştirme süreci</p>
 <p class="proc zh">开发流程</p>
-<p class="proc ar" dir="rtl">مراحل التطوير</p>
+<p class="proc ar" dir="rtl">مراحل التطوير</p> <p class="proc km" lang="km">ដំណើរការអភិវឌ្ឍ</p>
   <div class="steps">
     <div><img src="img/step1.webp" alt="" width="160" height="160" loading="lazy"><span class="en">Planning</span><span class="ko">기획</span><span class="tr">Planlama</span>
 <span class="zh">策划</span>
-<span class="ar" dir="rtl">التخطيط</span></div>
+<span class="ar" dir="rtl">التخطيط</span> <span class="km" lang="km">ការរៀបចំផែនការ</span></div>
     <div><img src="img/step2.webp" alt="" width="160" height="160" loading="lazy"><span class="en">R&amp;D</span><span class="ko">연구 및 개발</span><span class="tr">Ar-Ge</span>
 <span class="zh">研发</span>
-<span class="ar" dir="rtl">البحث والتطوير</span></div>
+<span class="ar" dir="rtl">البحث والتطوير</span> <span class="km" lang="km">ស្រាវជ្រាវ និងអភិវឌ្ឍ</span></div>
     <div><img src="img/step3.webp" alt="" width="160" height="160" loading="lazy"><span class="en">Manufacturing</span><span class="ko">제작</span><span class="tr">Üretim</span>
 <span class="zh">生产</span>
-<span class="ar" dir="rtl">التصنيع</span></div>
+<span class="ar" dir="rtl">التصنيع</span> <span class="km" lang="km">ផលិតកម្ម</span></div>
     <div><img src="img/step4.webp" alt="" width="160" height="160" loading="lazy"><span class="en">Delivery</span><span class="ko">배달</span><span class="tr">Teslimat</span>
 <span class="zh">交付</span>
-<span class="ar" dir="rtl">التسليم</span></div>
+<span class="ar" dir="rtl">التسليم</span> <span class="km" lang="km">ការដឹកជញ្ជូន</span></div>
   </div>
 </section>
 
@@ -516,7 +521,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <p class="sub ko">국경을 넘어, 건강의 가치를 전하다.</p>
     <p class="sub tr">Sağlıklı yaşamın değerini sınırların ötesine taşıyoruz.</p>
 <p class="sub zh">让健康的价值跨越国界。</p>
-<p class="sub ar" dir="rtl">نشارك قيمة العافية بلا حدود.</p>
+<p class="sub ar" dir="rtl">نشارك قيمة العافية بلا حدود.</p> <p class="sub km" lang="km">ចែករំលែកគុណតម្លៃនៃសុខភាព ហួសពីព្រំដែន។</p>
   </div>
   <img src="img/ending.webp" alt="Black Garlic, Red Ginseng and Queen's Choice jelly boxes standing together" width="1200" height="748" loading="lazy">
   <div class="bot">
@@ -525,7 +530,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
     <p class="oem ko">OEM · ODM 제조 상담 환영</p>
     <p class="oem tr">OEM · ODM iş birliklerine açığız</p>
 <p class="oem zh">欢迎 OEM · ODM 合作</p>
-<p class="oem ar" dir="rtl">نرحب بشراكات OEM · ODM</p>
+<p class="oem ar" dir="rtl">نرحب بشراكات OEM · ODM</p> <p class="oem km" lang="km">ស្វាគមន៍ភាពជាដៃគូ OEM · ODM</p>
     <p class="foot">© NFOOD Co., Ltd. · Halal Jelly Collection</p>
   </div>
 </footer>
@@ -533,7 +538,7 @@ html:lang(ko) .chip{min-height:0;height:26px;white-space:nowrap;font-size:11.5px
 </div>
 <script>
 {
-  const langs = ['en', 'ko', 'tr', 'zh', 'ar'];
+  const langs = ['en', 'ko', 'tr', 'zh', 'ar', 'km'];
   const set = l => {
     if (!langs.includes(l)) l = 'en';
     document.body.className = 'l-' + l;
